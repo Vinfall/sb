@@ -1,10 +1,10 @@
 {
-    "version": "1.0.42",
+    "version": "1.0.44",
     "description": "Sarasa Gothic, a CJK composite font based on Inter, Iosevka and Source Han Sans (SuperTTC variant)",
     "homepage": "https://github.com/be5invis/Sarasa-Gothic",
     "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.42/Sarasa-SuperTTC-1.0.42.7z",
-    "hash": "af03691e435f4c63457bdea791d9ab15c3c8f57afaf2d290dd2c9a8dd3dc63a0",
+    "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/Sarasa-SuperTTC-1.0.44.7z",
+    "hash": "8c7772154608e637184c1097e7e2c82a96cbf331d82541f82072fb532928ee41",
     "notes": "Download only. ALWAYS unpack cache and INSTALL FOR ALL USERS.",
     "checkver": "github",
     "autoupdate": {
