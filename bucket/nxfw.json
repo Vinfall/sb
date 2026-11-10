@@ -1,13 +1,13 @@
 {
-    "version": "23.0.1",
+    "version": "23.6.0",
     "description": "Nintendo Switch firmware",
     "homepage": "https://support.nintendo.com/jp/switch/system_update/index.html",
     "license": {
         "identifier": "Proprietary",
         "url": "https://support.nintendo.com/jp/switch/eula/usage_policy.html"
     },
-    "url": "https://github.com/sthetix/NXFW/releases/download/23.0.1/FW-23.0.1.zip",
-    "hash": "bbad99b7e1c3ce93a2b7129864567e01a6cb41d4b08395f6b0de92c253f6b43a",
+    "url": "https://github.com/sthetix/NXFW/releases/download/23.6.0/FW-23.6.0.zip",
+    "hash": "a9e1dcad8217215b725df2d2750569419fd789714591c4c743198f3538a5d68a",
     "checkver": {
         "github": "https://github.com/sthetix/NXFW"
     },
