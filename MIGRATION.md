@@ -9,19 +9,19 @@ Also, I assume buckets are added locally to `$env:SCOOP` instead of globally to 
 
 Certain manifests cannot be installed locally due to the non-portable nature,
 in such case, I would add `sudo` prefix and `-g` suffix
-and you are suggested to enable built-in sudo (24H2+) or install gsudo first.
+and you are suggested to install gsudo first.
 
 ```powershell
-# run in an elevated PowerShell
-
 # install gsudo, recommended
 scoop uninstall main/sudo
 scoop uninstall main/sudo -g
-scoop install main/gsudo -g
+# NOTE: do NOT install gsudo globally to avoid permission loophole
+scoop install main/gsudo
 gsudo config PathPrecedence --global True
 
-# OR use built-in sudo (24H2+), NOT recommended
-sudo config --enable normal
+# OR use built-in sudo (24H2+), strongly discouraged
+# NOT WORKING unless you are already in Administrator group
+# sudo config --enable normal
 ```
 
 ## bulk-crap-uninstaller
