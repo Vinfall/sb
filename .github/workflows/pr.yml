@@ -2,9 +2,7 @@ name: PR
 
 on:
   pull_request:
-    types: [opened] # dangerous-triggers, see zizmor.yml
-  issue_comment:
-    types: [created]
+    types: [opened]
 jobs:
   pullRequestHandler:
     name: Pull Request Handler
