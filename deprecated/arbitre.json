@@ -1,0 +1,38 @@
+{
+    "version": "3.1.0",
+    "description": "Execute locally, lint, and fix GitHub Actions workflows",
+    "homepage": "https://github.com/jdx/arbitre",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip",
+            "hash": "90d7462c40342aff12c4205a388a400aa91ebeda896801b99ade879dbbd8f2fa"
+        },
+        "32bit": {
+            "url": "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_386.zip",
+            "hash": "4bb7ccdaf40cd6e05dc4381ea7b9f252620f96267b3f03051c8b2d7322ff71d4"
+        },
+        "arm64": {
+            "url": "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_arm64.zip",
+            "hash": "eec5b0bcc878d3f82a1937a42ddccacbb0fd415855c31cd33b283b347f96c90f"
+        }
+    },
+    "bin": "arbitre.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jdx/arbitre/releases/download/v$version/arbitre_$version_windows_amd64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/jdx/arbitre/releases/download/v$version/arbitre_$version_windows_386.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/jdx/arbitre/releases/download/v$version/arbitre_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/arbitre_$version_checksums.txt"
+        }
+    }
+}
