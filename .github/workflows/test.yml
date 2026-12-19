@@ -7,12 +7,17 @@ on:
       - "main"
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     name: Test
     permissions:
       contents: read
     runs-on: windows-latest
+    timeout-minutes: 30
     strategy:
       matrix:
         shell: [powershell, pwsh]
