@@ -60,6 +60,7 @@ Unique:
 
 - azaharplus: fork of `games/azahar`
 - contextmenumanager: active fork of [ContextMenuManager][ContextMenuManager]
+- darkline: PDF editor + EPUB reader
 - eka2l1: Symbian OS/N-Gage emulator
 - hikarifield: Hikari Field Client
 - np21w(-beta): Neko Project 21/W, PC-9800 Series Emulator
